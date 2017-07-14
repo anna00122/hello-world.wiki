@@ -5,8 +5,7 @@ Welcome to the hello-world wiki!
 
 >인용문 
 
-₩₩₩
-
+₩₩
 public class HelloWorld {
 	public static void main(String[] args){
 		System.out.println("Hello JavaGi"); 
@@ -16,4 +15,4 @@ public class HelloWorld {
 
 }
 
-₩₩₩
+₩₩
