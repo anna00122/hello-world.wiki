@@ -9,10 +9,7 @@ Welcome to the hello-world wiki!
 public class HelloWorld {
 	public static void main(String[] args){
 		System.out.println("Hello JavaGi"); 
-		System.out.println("Hi World");
-		
+		System.out.println("Hi World");		
 	}
-
 }
-
 ₩₩
